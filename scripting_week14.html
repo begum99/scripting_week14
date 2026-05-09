@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+<p>write your name</p>
+<input type="text" id="name">
+<button onclick="writeNames()">Gönder</button>
+
+<script>
+function writeNames() {
+	let name = document.getElementById("name").value;
+	if( name == "ertug") {
+		let a = "";
+    		for(let i = 0; i < name.length; i++) {
+    			a = a + name[i];
+        		console.log(a);
+        }
+    }
+    else if(name == "hamza"){
+    	let b = "hamza";
+        for(let i = b.length; i>0;i--) {
+        	console.log(b.substring(0,i));
+          }
+      }
+      else {
+      		alert("yok ablacım nakit yok");
+          }
+   }
+</script>
+
+</body>
+</html>
+
+
